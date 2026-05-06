@@ -2,15 +2,13 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
-import FaqDouble from '@/components/sections/faq/FaqDouble';
-import FeatureCardTwentyFive from '@/components/sections/feature/FeatureCardTwentyFive';
 import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 import HeroBillboardScroll from '@/components/sections/hero/HeroBillboardScroll';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import TeamCardTen from '@/components/sections/team/TeamCardTen';
-import { Award, Shield, Zap, UserCheck, Users, Camera, Clock, Star, BadgeCheck } from "lucide-react";
+import FeatureCardTwentyFive from '@/components/sections/feature/FeatureCardTwentyFive';
+import { Clock, Camera, Star, BadgeCheck } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -122,6 +120,7 @@ export default function LandingPage() {
             <TeamCardTen 
                 title="Meet the Legends"
                 tag="Our Staff"
+                membersAnimation="slide-up"
                 memberVariant="card"
                 useInvertedBackground={false}
                 members={[
