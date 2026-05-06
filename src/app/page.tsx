@@ -53,7 +53,7 @@ export default function LandingPage() {
       }}
       title="الحاتي الأصلي.. طعم يجمع العائلة منذ سنوات"
       description="Experience the finest Egyptian grills and authentic oriental flavors in the heart of Cairo."
-      imageSrc="http://img.b2bpic.net/free-photo/closeup-turk-with-coffee-blurred-background_169016-15144.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/closeup-turk-with-coffee-blurred-background_169016-15144.jpg?_wi=1"
     />
   </div>
 
@@ -68,13 +68,13 @@ export default function LandingPage() {
           id: "p1",
           name: "Grilled Lamb Ribs",
           price: "Premium",
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-traditional-azerbaijani-buglama-white-plate-with-onions_140725-10305.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-traditional-azerbaijani-buglama-white-plate-with-onions_140725-10305.jpg?_wi=1",
         },
         {
           id: "p2",
           name: "Rice Me'amar",
           price: "Special",
-          imageSrc: "http://img.b2bpic.net/free-photo/seafood-rice-vegetables-dish_23-2148249218.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/seafood-rice-vegetables-dish_23-2148249218.jpg?_wi=1",
         },
         {
           id: "p3",
@@ -124,7 +124,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/purple-rice-berries-cooked-with-grilled-chicken-breast-pumpkin-carrot-leaves-mint-leaves-dish-spoon-fork-clean-food_1150-19859.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-turk-with-coffee-blurred-background_169016-15144.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-turk-with-coffee-blurred-background_169016-15144.jpg?_wi=2",
           imageAlt: "grilled lamb ribs gourmet plate",
         },
         {
@@ -139,7 +139,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/3d-view-chinese-new-year-reunion-dinner-table-arrangement_23-2151072495.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-traditional-azerbaijani-buglama-white-plate-with-onions_140725-10305.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-traditional-azerbaijani-buglama-white-plate-with-onions_140725-10305.jpg?_wi=2",
           imageAlt: "grilled lamb ribs gourmet plate",
         },
         {
@@ -154,7 +154,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-kitchen_23-2149631732.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/seafood-rice-vegetables-dish_23-2148249218.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/seafood-rice-vegetables-dish_23-2148249218.jpg?_wi=2",
           imageAlt: "grilled lamb ribs gourmet plate",
         },
       ]}
