@@ -12,7 +12,7 @@ import PricingCardEight from '@/components/sections/pricing/PricingCardEight';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import TeamCardTwo from '@/components/sections/team/TeamCardTwo';
 import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCardTwo';
-import { Award, Shield, Zap } from "lucide-react";
+import { Award, Shield, Zap, UserCheck } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -34,7 +34,7 @@ export default function LandingPage() {
             navItems={[
               { name: "Home", id: "hero" },
               { name: "Signature", id: "gallery" },
-              { name: "Menu", id: "menu" },
+              { name: "Membership", id: "membership" },
               { name: "Reservations", id: "contact" },
             ]}
             brandName="El Haty"
@@ -66,6 +66,26 @@ export default function LandingPage() {
             ]}
             title="Signature Masterpieces"
             description="Our legendary offerings crafted with generations of expertise."
+          />
+        </div>
+
+        <div id="membership" data-section="membership">
+          <FeatureCardTwentyFive
+            animationType="slide-up"
+            textboxLayout="split"
+            useInvertedBackground={true}
+            features={[
+              {
+                title: "Elite Rewards",                description: "Earn points on every meal at El Haty and unlock exclusive perks.",                icon: UserCheck,
+                mediaItems: [
+                  { imageSrc: "http://img.b2bpic.net/free-photo/gold-credit-card-with-key-hand_23-2149176318.jpg" },
+                  { imageSrc: "http://img.b2bpic.net/free-photo/digital-marketing-concept-with-smartphone_23-2149156461.jpg" },
+                ],
+              },
+            ]}
+            title="El Haty Elite"
+            description="Join our exclusive membership portal for loyal food lovers."
+            buttons={[{ text: "Join Now", href: "#" }]}
           />
         </div>
 
@@ -107,7 +127,7 @@ export default function LandingPage() {
             logoText="El Haty"
             columns={[
               { title: "Locations", items: [{ label: "Hadayek El Kobba", href: "#" }, { label: "Dokki", href: "#" }] },
-              { title: "Quick Links", items: [{ label: "Menu", href: "#menu" }, { label: "Reservations", href: "#contact" }] },
+              { title: "Quick Links", items: [{ label: "Membership", href: "#membership" }, { label: "Reservations", href: "#contact" }] },
             ]}
           />
         </div>
